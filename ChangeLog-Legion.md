@@ -23,7 +23,7 @@
 **v0.6.1 (02.28.18)**
 
     Fix an error when login
-    No longer show healing without any effective healing
+    Only show healing which has effective healing
     Remove player died info
 
 **v0.6.0 (02.20.18)**
