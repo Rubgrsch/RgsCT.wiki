@@ -5,8 +5,7 @@
 
 **v1.1.0 (10.29.18)**
 
-    Rewrite merge related code to improve performance.
-
+    Rewrite merge related code to improve performance
 
 **v1.0.3 (09.22.18)**
 
@@ -16,13 +15,12 @@
 
 **v1.0.2 (09.04.18)**
 
-    Self-healing will be shown in IncomingFrame for tanks/DPS.
+    Self-healing will be shown in IncomingFrame for tanks/DPS
 
 **v1.0.1 (07.25.18)**
 
     '+' is always shown for player's healing
     Update CallbackHandler to latest version
-    Update zhTW (Credit: EK)
 
 **v1.0.0 (07.19.18)**
 
