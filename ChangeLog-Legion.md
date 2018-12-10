@@ -14,7 +14,7 @@
 
 **v0.7.0 (04.17.18)**
 
-    Add an option for font.
+    Add an option for font
 
 **v0.6.2 (03.28.18)**
 
@@ -35,20 +35,20 @@
 **v0.5.3 (02.11.18)**
 
     Change melee icon
-    The raw amount will now be displayed, which includes overkill/overhealing.
+    Raw value (with overhealing/overkill) is now displayed
 
 **v0.5.2 (02.05.18)**
 
-    Fix some options not applied immediately. No reload needed anymore.
+    Fix some options not applied immediately
     Reduce memory usage
 
 **v0.5.1 (01.31.18)**
 
-    Change info frame size to fix line breaks. This also changes its position.
+    Change info frame size to fix line breaks
     Add dispel and steal info
     Add destName for interrupt msg
     Disable FCT CVar
-    Don't show "player died" when player gets out of vehicle.
+    Don't show "player died" when player gets out of vehicle
 
 **v0.5.0 (01.27.18)**
 
@@ -62,4 +62,4 @@
 
 **v0.4.0 (01.24.18)**
 
-    First release.
+    First release
