@@ -10,7 +10,7 @@
 **v0.7.1 (04.22.18)**
 
     Add support for 8.0 BfA
-    Dropdown now supports scrolling
+    Add support for dropdown scrolling
 
 **v0.7.0 (04.17.18)**
 
@@ -30,12 +30,12 @@
 
     Add compatibilitiy for BfA
     GUI tweak
-    Fix an errror when trying to move frames without enabling movers
+    Fix an errror with noninteractive area
 
 **v0.5.3 (02.11.18)**
 
     Change melee icon
-    Raw value (with overhealing/overkill) is now displayed
+    Raw value (with overhealing/overkill) is displayed instead of the effective ones
 
 **v0.5.2 (02.05.18)**
 
@@ -48,7 +48,7 @@
     Add dispel and steal info
     Add destName for interrupt msg
     Disable FCT CVar
-    Don't show "player died" when player gets out of vehicle
+    Don't show "player died" when out of vehicle
 
 **v0.5.0 (01.27.18)**
 
