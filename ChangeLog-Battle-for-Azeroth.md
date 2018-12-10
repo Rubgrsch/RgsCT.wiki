@@ -1,4 +1,4 @@
-**v1.1.1 (18.11.30)**
+**v1.1.1 (11.30.18)**
 
     Add a toggle to show outgoing
     Fix merge not properly working for disc priest
