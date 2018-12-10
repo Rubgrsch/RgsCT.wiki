@@ -1,30 +1,31 @@
-v1.1.1 (18.11.30)
+**v1.1.1 (18.11.30)**
 
     Add a toggle to show outgoing
     Fix merge not properly working for disc priest
 
-v1.1.0 (10.29.18)
+**v1.1.0 (10.29.18)**
 
     Rewrite merge related code to improve performance.
 
 
-v1.0.3 (09.22.18)
+**v1.0.3 (09.22.18)**
 
     'Merge AoE' also works on incoming damage/healing
     GUI improvements
     Print info in chat when entering mover mode
 
-v1.0.2 (09.04.18)
+**v1.0.2 (09.04.18)**
 
     Self-healing will be shown in IncomingFrame for tanks/DPS.
 
-v1.0.1 (07.25.18)
+**v1.0.1 (07.25.18)**
 
     '+' is always shown for player's healing
     Update CallbackHandler to latest version
     Update zhTW (Credit: EK)
 
-v1.0.0 (07.19.18)
+**v1.0.0 (07.19.18)**
+
     Bump toc to 8.0.1
     Remove Legion compability
     Leech is now always filtered
