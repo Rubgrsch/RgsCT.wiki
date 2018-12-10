@@ -15,7 +15,7 @@
 
 **v1.0.2 (09.04.18)**
 
-    Self-healing will be shown in IncomingFrame for tanks/DPS
+    Self-healing is shown in IncomingFrame for tanks/DPS
 
 **v1.0.1 (07.25.18)**
 
@@ -27,4 +27,4 @@
     Bump toc to 8.0.1
     Remove Legion compability
     Leech is now always filtered
-    Update some description
+    Update description
