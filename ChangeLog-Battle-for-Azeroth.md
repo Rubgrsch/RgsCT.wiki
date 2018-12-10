@@ -27,4 +27,3 @@
     Bump toc to 8.0.1
     Remove Legion compability
     Leech is now always filtered
-    Update description
