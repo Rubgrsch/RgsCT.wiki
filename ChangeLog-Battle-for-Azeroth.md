@@ -1,3 +1,7 @@
+**v1.1.2 (12.23.18)**
+
+    Add absorbed amount
+
 **v1.1.1 (11.30.18)**
 
     Add a toggle to show outgoing
