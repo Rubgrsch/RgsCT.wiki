@@ -1,10 +1,10 @@
 **v0.7.3 (06.22.18)**
 
-    Fix dropdwon texture issues
+    Fix dropdown texture issues
 
 **v0.7.2 (05.12.18)**
 
-    Add an option for InFrame which shows healing/damage taken
+    Add an option to hide healing/damage taken
     Add a texture for dropdown
 
 **v0.7.1 (04.22.18)**
@@ -30,7 +30,7 @@
 
     Add compatibilitiy for BfA
     GUI tweak
-    Fix an errror with noninteractive area
+    Fix noninteractive area from movers
 
 **v0.5.3 (02.11.18)**
 
