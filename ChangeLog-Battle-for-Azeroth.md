@@ -1,3 +1,7 @@
+**v1.1.3 (04.25.19)**
+
+    Allow critical marks for merged combat text
+
 **v1.1.2 (12.23.18)**
 
     Add absorbed amount
