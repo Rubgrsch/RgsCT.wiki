@@ -1,3 +1,8 @@
+**v1.1.4 (06.27.19)**
+
+    Bump toc to 8.2
+    Update LibSharedMedia-3.0 to latest version
+
 **v1.1.3 (04.25.19)**
 
     Allow critical marks for merged combat text
