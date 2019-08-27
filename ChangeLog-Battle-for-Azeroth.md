@@ -1,7 +1,7 @@
 **v1.1.5 (08.23.19)**
 
     Update LibSharedMedia-3.0 to latest version
-    Fix a protential issue with options status
+    Fix a potential issue with options status
 
 **v1.1.4 (06.27.19)**
 
