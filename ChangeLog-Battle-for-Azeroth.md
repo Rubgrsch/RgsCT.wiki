@@ -1,3 +1,7 @@
+**v1.1.6 (10.12.19)**
+
+    Update LibSharedMedia-3.0 to latest version
+
 **v1.1.5 (08.23.19)**
 
     Update LibSharedMedia-3.0 to latest version
@@ -5,7 +9,6 @@
 
 **v1.1.4 (06.27.19)**
 
-    Bump toc to 8.2
     Update LibSharedMedia-3.0 to latest version
 
 **v1.1.3 (04.25.19)**
@@ -42,6 +45,5 @@
 
 **v1.0.0 (07.19.18)**
 
-    Bump toc to 8.0.1
     Remove Legion compability
     Leech is now always filtered
