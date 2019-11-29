@@ -1,19 +1,19 @@
 **v1.2.0 (11.30.19)**
 
-    Fix pet/guardian damage not showing if it's target/focus.
+    Fix pet/guardian damage not showing if it's target/focus
 
 **v1.1.6 (10.12.19)**
 
-    Update LibSharedMedia-3.0 to latest version
+    Update LibSharedMedia-3.0
 
 **v1.1.5 (08.23.19)**
 
-    Update LibSharedMedia-3.0 to latest version
+    Update LibSharedMedia-3.0
     Fix a potential issue with options status
 
 **v1.1.4 (06.27.19)**
 
-    Update LibSharedMedia-3.0 to latest version
+    Update LibSharedMedia-3.0
 
 **v1.1.3 (04.25.19)**
 
@@ -45,7 +45,7 @@
 **v1.0.1 (07.25.18)**
 
     '+' is always shown for player's healing
-    Update CallbackHandler to latest version
+    Update CallbackHandler
 
 **v1.0.0 (07.19.18)**
 
