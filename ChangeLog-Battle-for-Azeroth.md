@@ -1,3 +1,7 @@
+**v1.2.0 (11.30.19)**
+
+    Fix pet/guardian damage not showing if it's target/focus.
+
 **v1.1.6 (10.12.19)**
 
     Update LibSharedMedia-3.0 to latest version
