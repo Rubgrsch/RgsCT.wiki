@@ -1,3 +1,7 @@
+**v1.2.1 (02.10.20)**
+
+    Block self damage missed info
+
 **v1.2.0 (11.30.19)**
 
     Fix pet/guardian damage not showing if it's target/focus
