@@ -1,3 +1,7 @@
+**v1.2.2 (03.22.20)**
+
+    Combat info and spell missed from pets are now shown
+
 **v1.2.1 (02.10.20)**
 
     Block self damage missed info
