@@ -1,3 +1,9 @@
+**v1.2.3 (04.16.20)**
+
+    Fix extreme huge CT text not showing correctly
+    Simplify spell info message
+    Improve performance a bit
+
 **v1.2.2 (03.22.20)**
 
     Combat info and spell missed from pets are now shown
